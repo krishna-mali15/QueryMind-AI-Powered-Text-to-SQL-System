@@ -1,4 +1,4 @@
-# AskMyData — AI-Powered Text-to-SQL Assistant with Schema RAG
+# QueryMind — AI-Powered Text-to-SQL Assistant with Schema RAG
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg)](https://fastapi.tiangolo.com/)
